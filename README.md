@@ -1,61 +1,31 @@
-## Tax Token (Token 2022) Pumpfun Smart Contract ⚓
-Pump.fun smart contract that works just like pump.fun, but with Token 2022 to support fee distribution to users and token creator. 
-After hitting 100% bonding curve it is migrated to Raydium CPMM pool.
+Hey bro,
 
-There are 2 types of contracts that I have developed, one that use SPL token and migrating to Raydium AMM (V4), and one that use token 2022 to support earning from fee and migrate to Raydium CPMM.
+I know it was you who hacked me. You played really smart with that pino pretty logger thing.
 
-#### Token 2022 (tax token) contract deployed to devnet.
-[4kVhbPiRZZm5HHruHgQfR42tDGXE1SuCTkcrZ5bHGDCp](https://solscan.io/account/4kVhbPiRZZm5HHruHgQfR42tDGXE1SuCTkcrZ5bHGDCp?cluster=devnet)
-
-#### SPL token pump.fun contract deployed to devnet.
-[5mdPUgyK9mqosLtqZvfpY5pcpCqQBWHuS3XoU34CrJK3](https://solscan.io/account/5mdPUgyK9mqosLtqZvfpY5pcpCqQBWHuS3XoU34CrJK3?cluster=devnet)
+But please understand the situation I’m in right now. The money that was taken was not mine. I only have around $10,000 personally, and I have no way to cover the full loss myself.
 
 
-### Benefits of upgrated new Token 2022 Pump.fun smart contract compared to pump.fun
-- The token creator and token holders get reward from tax fee from token itself, decreasing the possibility of rug pull by rewarding token creator not by pulling liquidity but by holding the token.
-- CPMM pool creation does not need openbook market program, and costs much less to create pool, providing pool creator much more SOL and reduce loss when migrating to raydium.
+The people involved know me personally and are putting extreme pressure on me. They have my home addresses and have given me 1 day to return the funds.
 
+They will beat me to death, and I have nowhere to go. They think it's me who hacked. 
 
-In here, you can see the creation transaction, buy and sell transaction and withdraw transaction
+I’m begging you as a human being, please help me here.
 
-## Environement and Development ⚙️
-- For the one who want to clone the project, need to setup as following
+Keep $10,000 for yourself if you want to consider it a reward for your work, but please return the rest so I can settle this situation and live.
 
-```
-    - anchor : v0.30.1
-    - solana : v1.18.18
-    - rustc : v1.82.0 
-```
-- Main functions
+I am literally mentally fucked I am terrified of this situation they are going to beat me to death literally for this.
 
-```
-    - Contract initialization
-    - Launching pool (bonding curve)
-    - Swap (buy and sell)
-    - Migration (Raydium CPMM)
-    - Some admin related functions
-```
+They are nonstop calling me and giving threats to my mom and me
 
+Wallet address:
+4FBP7tDgkjgtnqdevEhQ7o66xYNRGxnJwZxp7qEWwWko
 
-## Recording of pumpfun smart contract test process
+If possible, please reply to me at least once so we can talk. I will genuinely owe you for life.
 
-You can see how the project works from this video.
+I only have mom at my house, and she doesn't know about this yet. They are going to come tomorrow and beat me infront of her and I have no evidence to prove that it was not me
 
-https://github.com/user-attachments/assets/09ecf494-117f-4e8b-926f-7f27942d182f
+Whatever you ask for I'll do it bro. I'll be a slave for you for the whole life but please save my life here. I am terrified of my life. 
 
+Please bro, I’m in serious trouble. Hope you understand
 
-Uploaded the contract test video with solscan explorer to my X.
-[Smart Contract Test Video](https://x.com/Rabnail_SOL/status/1902255553650340249)   
-
-Original smart contract test video recorded.
-
-https://github.com/user-attachments/assets/54606cb9-3be0-49a9-a92d-2759d0648f4b
-
-
-### Frontend and backend part is also developed and reserved as private.
-
-### Raydium migration and other detailed code are reserved for private, you can contact me for more understanding about the project and other features
-
-### 👤 Author
-#### Twitter: [@Rabnail_SOL](https://twitter.com/Rabnail_SOL)   
-#### Telegram: [@Rabnail_SOL](https://t.me/Rabnail_SOL)   
+I cant think and it is my last attempt for everything 
